@@ -473,9 +473,98 @@
 }
 
 /* ######################## Occasion Section ########################## */
-@media (max-width: 950px) {}
+@media (max-width: 950px) {
+    .occasions {
+        padding: 60px 0;
+    }
+    
+    .occasions-container {
+        padding: 0 2rem;
+    }
 
-@media screen and (max-width: 768px) {}
+    .occasions-grid {
+        gap: 20px;
+    }
+
+    .occasion-img {
+        height: 500px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .occasions {
+        padding: 50px 0;
+    }
+
+    .occasions-container {
+        padding: 0 0 0 1.5rem;
+    }
+
+    .occasions .section-header {
+        padding-right: 1.5rem;
+        margin-bottom: 30px;
+    }
+
+    .section-subtitle {
+        padding-right: 1.5rem;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .occasions-grid {
+        display: flex;
+        grid-template-columns: none;
+        overflow-x: auto;
+        gap: 15px;
+        scroll-snap-type: x mandatory;
+        padding-right: 1.5rem;
+        padding-bottom: 20px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        margin-bottom: 20px;
+    }
+
+    .occasions-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .occasion-card {
+        min-width: 85vw;
+        scroll-snap-align: center;
+        text-align: center;
+    }
+
+    .occasion-img {
+        height: 300px;
+        border-radius: 2px;
+    }
+
+    .occasion-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .occasion-content h3 {
+        font-size: 1.1rem;
+        margin-top: 10px;
+    }
+    
+    .occasion-content p {
+        font-size: 0.9rem;
+        margin: 0 auto 15px auto;
+        max-width: 100%;
+    }
+
+    
+
+    .occasions-footer {
+        padding-right: 1.5rem;
+        margin-top: 20px;
+    }
+    
+
+}
 
 /* ######################## Ethos Section ########################## */
 @media (max-width: 950px) {}
