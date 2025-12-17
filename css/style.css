@@ -1,0 +1,1083 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body , html {
+    height: 100vh;
+    width: 100%;
+    font-family: var(--font-body);
+    
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ul {
+    list-style: none;
+}
+
+/* ######################## Utility Classes ########################## */
+.container{
+    width: var(--container-width);
+    margin: 0 auto;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 35px;
+    background-color: #FFFFFF; /* White button */
+    color: var(--accent-color); /* Dark Green text */
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color); /* Gold on hover */
+    color: #FFFFFF;
+}
+.btn-primary:hover i {
+    transform: translateX(6px);
+    transition: all .4s ease;
+}
+
+
+.btn-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 12px 35px;
+    font-family: var(--font-body);
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border:2px solid var(--accent-color);
+    transition: background 0.3s;
+}
+.btn-dark:hover {
+    color: var(--accent-color); /* Gold on hover */
+    background-color: transparent;
+}
+.btn-dark:hover i {
+    transform: translateX(6px);
+    transition: all .4s ease;
+}
+
+.btn-sec {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    text-align: center;
+    border: 1px solid var(--accent-color); /* Dark Green Border */
+    color: var(--accent-color);
+    background-color: transparent;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-transform: none; 
+}
+.btn-sec:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+}
+/* ######################## Top-Bar ########################## */
+.top-bar{
+    background-color: var(--accent-color);
+    width: 100%;
+    color: var(--primary-color);
+    text-align: center;
+    letter-spacing: 0.5px;
+    font-weight: 400;
+    padding: 0.5rem;
+    font-size: 0.8rem
+}
+
+
+/* ######################## Nav-Bar ########################## */
+.navbar {
+    width: 100%;
+    background-color: var(--color-primary);
+    position: relative;
+}
+
+/* ######################## Nav-Bar Upper ########################## */
+.nav-upper {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    align-items: center;
+}
+
+.search{
+    position: relative;
+    padding-left: 4rem;
+}
+
+.search input {
+    border: 1px solid rgb(166, 166, 166);
+    background: transparent;
+    padding: 8px 1rem;
+    font-family: var(--font-body);
+    width: 200px;
+    outline: none;
+    font-size: 12px;
+    border-radius: 40px;
+}
+.search input::placeholder {
+    color: rgb(157, 156, 156);
+}
+.search input:focus {
+    box-shadow: 0 0 5px var(--gold-color);
+}
+.search i{
+    position: absolute;
+    top:25%;
+    right:10px
+}
+
+.logo img {
+    height: 50px; /* Adjust based on actual logo file aspect ratio */
+    display: block;
+}
+
+.nav-icons {
+    display: flex;
+    padding-right: 4rem;
+    gap: 20px;
+    font-size: 20px; /* Icon size */
+    color: var(--accent-color);
+    cursor: pointer;
+
+}
+
+/* ######################## Nav-Bar Lower ########################## */
+
+.nav-lower {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 12px;
+    background-color: var(--light-pink);
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center; 
+    gap: 40px; /* Space between links */
+}
+
+.nav-links li{
+     position: relative;
+}
+
+.nav-links li::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: inline-block;
+    height:3px;
+    width:0%;
+    background: var(--gold-color);
+}
+
+.nav-links li a {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--accent-color);
+    transition: color 0.3s ease;
+
+}
+.nav-links li:hover a{
+    color: var(--gold-color); /* Gold hover effect */
+}
+.nav-links li:hover::before{
+     width:100%;
+     transition: width .5s ease;
+}
+
+/* ######################## Mobile NavBar Section ########################## */
+
+/* Hide the Mobile Menu Links */
+.mobile-nav-pills {
+    display: none;
+    gap: 12px;
+    overflow-x: auto; 
+    padding:10px 0; /* Padding matches container */
+    background: #fff;
+    width: 100%;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE 10+ */
+}
+
+.mobile-nav-pills::-webkit-scrollbar { 
+    display: none; 
+}
+
+.nav-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ccc; 
+    border-radius: 50px;  
+    padding: 4px 15px 4px 4px;
+    background: #fff;
+    text-decoration: none;
+    flex-shrink: 0; /* Prevents pills from squishing */
+    transition: border-color 0.3s ease;
+}
+
+.nav-pill:hover {
+    border-color: var(--accent-color);
+}
+
+/* Pill Image (Circle) */
+.pill-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.pill-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Pill Text */
+.nav-pill span {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* ######################## Hero Section ########################## */
+
+.hero-section {
+    display: flex; 
+    height: 80vh; /* Takes up 80% of the viewport height */
+    width: 100%;
+    overflow: hidden; /* Prevents scroll if images are too big */
+    margin-top: 0;
+}
+
+.hero-left {
+    flex: 1.4; /* Takes up roughly 60% of the width */
+    position: relative; /* Needed for positioning the overlay text */
+}
+
+.hero-right {
+    flex: 1; /* Takes up roughly 40% of the width */
+    position: relative;
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.hero-content-overlay {
+    position: absolute;
+    bottom: 4rem; 
+    left: 4rem;   
+    z-index: 2;   /* Ensures text sits on top of image */
+    max-width: 600px;
+}
+
+
+.hero-content-overlay h1 {
+    /* font-family: var(--font-heading); */
+    font-family: serif;
+    font-size: var(--heading-size); 
+    line-height: 1.1;
+    color: #FFFFFF; 
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.hero-content-overlay h1 em {
+    font-style: italic;
+    font-family: var(--font-heading); /* Keeps the Serif font for italics */
+}
+.hero-content-overlay p {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--primary-color); 
+    margin-bottom: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    max-width: 450px;
+}
+.hero-left::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.63), transparent);
+    /* pointer-events: none; */
+}
+
+/* ######################## Feat Section ########################## */
+
+#feats{
+    padding: 1.3rem;
+    width: 100%;
+}
+#feats ul{
+    display: flex;
+    justify-content: center;
+    gap: 1.3rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/* ######################## BestSeller Section ########################## */
+
+.bestseller-container{
+    padding: 0 4rem;
+    padding-bottom: 2rem;
+}
+.section-header {
+    margin-bottom: 40px;
+}
+.section-header h2 {
+    font-family: serif;
+    font-size: var(--heading-size); 
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+.section-header h2 em {
+    font-style: italic;
+    font-weight: 600; 
+}
+.filter-tabs {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-right: 0;
+}
+.filter-tabs::-webkit-scrollbar{
+    display: none;
+}
+.filter-tabs button {
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #ccc;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+.filter-tabs button.active,
+.filter-tabs button:hover {
+    background-color: var(--accent-color); /* Dark Green */
+    color: #fff;
+    border-color: var(--accent-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-bottom: 50px;
+    overflow-x: auto;
+}
+.product-grid::-webkit-scrollbar{
+    display: none;
+}
+.product-item {
+    text-align: left; 
+}
+.product-img {
+    height: 350px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.product-img img {
+    width: 100%;
+    min-width: 300px;
+    height: 350px; 
+    /* object-fit: contain; */
+}
+.product-info h3 {
+    font-family: var(--font-body); 
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+.price-box {
+    font-family: var(--font-body);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.current-price {
+    font-weight: 600;
+    margin-right: 2px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 13px;
+}
+
+.color-circle {
+    width: 1rem;
+    height: 1rem;
+    padding:2px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.color-circle.gold {
+    background-color: #E6C87C; 
+}
+.color-circle.silver {
+    background-color: #C0C0C0; 
+}
+
+.color-circle.gold.active,
+.color-circle.gold:hover {
+    border: 1px solid black;
+}
+.color-circle.silver.active,
+.color-circle.silver:hover {
+    border: 1px solid black;
+}
+
+.bestseller-footer {
+    text-align: center;
+}
+
+/* ######################## RecentlyView Section ########################## */
+
+.recently-viewed{
+    background-color: #EFDFD2;
+    padding-top: 60px;
+    padding-bottom: 10px;
+}
+
+.recent-container{
+    padding: 0 4rem;
+}
+
+.recently-viewed h2 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: #222;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 4 Columns specifically */
+    gap: 15px;
+}
+
+.recent-grid .product-item{
+    cursor: pointer;
+}
+.recently-viewed .product-img {
+    width:300px;
+    height: 250px; /* Slightly smaller than bestsellers */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+.recently-viewed .product-img img{
+    width:100%;
+    height: 100%;
+}
+
+/* ######################## Gift Section ########################## */
+
+.gift-container{
+    padding: 4rem 4rem;
+}
+.section-header {
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    text-align: center;
+    color: #111;
+    line-height: 1.1;
+}
+
+.section-header em {
+    font-style: italic;
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.gift-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1.2fr; /* Left side slightly narrower than Right */
+    gap: 40px;
+    align-items: stretch;
+    height: 100%;
+}
+.gift-left{
+    height: 100%;
+}
+.gift-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* height: 600px; Prevents it from getting too tall */
+}
+
+.gift-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 Columns */
+    gap: 20px;
+}
+.gift-item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+.gift-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1; /* Forces perfectly square images */
+}
+
+/* ######################## Promo Section ########################## */
+
+.promo-split-section {
+    display: flex;
+    width: 100%;
+    height: 600px;
+    margin-top: 4rem;
+    gap: 20px;
+}
+
+.promo-box {
+    flex: 1; 
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-box {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.promo-bg img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover; /* Fill the box while preserving aspect ratio */
+    object-position: center; /* Center the focal point */
+    display: block;
+    transition: transform 0.5s ease;
+}
+.promo-box:hover .promo-bg img {
+    transform: scale(1.01);
+}
+.dark-glass {
+    background-color: rgba(60, 60, 60, 0.8); /* Dark grey opacity */
+    color: #fff;
+    backdrop-filter: blur(4px); /* Glass effect */
+}
+.dark-glass:hover {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+.promo-content {
+    position: absolute;
+    bottom: 50px;
+    left: 40px;
+    z-index: 2;
+    color: #EFDFD2;
+}
+.promo-bg::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.93), transparent);
+    /* pointer-events: none; */
+}
+.promo-content h2 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* ######################## Collection Section ########################## */
+
+.collection-container{
+    padding-top: 7rem;
+    padding-bottom: 3rem;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); 
+    gap: 15px; 
+}
+.collection-item {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.collection-item:hover {
+    transform: translateY(-5px); 
+}
+
+.collection-img {
+    width: 100%;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.collection-img img {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    display: block;
+}
+.collection-item a {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600; 
+    color: #000;
+    font-size: 1.5rem;
+    text-decoration: underline; 
+    text-underline-offset: 4px; /* Space between text and line */
+    text-transform: capitalize;
+}
+
+.collection-item a:hover {
+    color: var(--accent-color); 
+}
+
+/* ######################## Occasion Section ########################## */
+
+.occasions {
+    background-color: #f5dccd; 
+    padding: 80px 0;
+}
+.occasions-container{
+    padding: 0 4rem;
+}
+.section-subtitle {
+    color: #555;
+    font-size: 14px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.occasions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.occasion-card {
+    display: flex;
+    flex-direction: column;
+}
+.occasion-img {
+    width: 100%;
+    height: 500px; 
+    margin-bottom: 20px;
+}
+.occasion-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.occasion-content h3 {
+    font-family: var(--font-body); 
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+.occasion-content p {
+    font-size: 14px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 90%;
+}
+
+.occasions-footer {
+    text-align: center;
+}
+
+
+/* ######################## Ethos Section ########################## */
+
+.ethos{
+    margin-top: 2rem;
+}
+.ethos-container {
+    display: flex;
+    align-items: center; 
+    gap: 60px; 
+    padding: 0 4rem;
+}
+.ethos-left {
+    flex: 1; /* Takes 50% width */
+}
+.ethos-left img {
+    width: 100%;
+    height: 600px;
+    /* display: block;
+    object-fit: cover; */
+}
+.ethos-right {
+    flex: 1; /* Takes 50% width */
+    padding-right: 20px;
+}
+.ethos-right h5 {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.ethos-right h2{
+    text-align: left;
+    line-height: 1.1;
+    margin-bottom: 0;
+}
+
+.ethos-right p {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 90%;
+}
+
+/* ######################## Lab-Grown Section ########################## */
+.lab-grown {
+    margin-top: 4rem;
+    background: radial-gradient(ellipse, #ffffff 40%,#f1c7a5) 
+}
+.lab-container{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.lab-left {
+    flex: 1;
+}
+.lab-left img {
+    width: 100%;
+    max-width: 600px; /* Limits the diamond image size so it doesn't takeover */
+    height: 600px;
+    display: block;
+    margin: 0 auto;
+    mix-blend-mode: multiply; /* Helps image blend into bg if it has white edges */
+}
+.lab-right {
+    flex: 1.2; 
+}
+.lab-right h2 {
+    text-align: left;
+    margin-bottom: 0;
+}
+.lab-right p {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    max-width: 90%;
+    margin-bottom: 1rem;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Columns */
+}
+.feature-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+}
+.feature-box img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.feature-box span {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: #333;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* ######################## Testimonials Section ########################## */
+.testimonials {
+    padding: 80px 0;
+    background-color: #FDFBF7; 
+}
+.testimonials-container{
+ padding: 0 4rem;
+}
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 Columns */
+    gap: 25px;
+    margin-bottom: 50px;
+    overflow-x: auto;
+}
+.reviews-grid::-webkit-scrollbar{
+    display: none;
+}
+.review-card {
+    text-align: left;
+}
+.review-img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.review-img img {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    display: block;
+}
+.review-content .stars {
+    color: #333; 
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.review-content h4 {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.review-content p {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.review-content .author {
+    font-weight: 700;
+    color: #000;
+    font-size: 13px;
+    display: block;
+    text-align: right; /* Aligns author name to the right */
+}
+
+.reviews-footer {
+    text-align: center;
+}
+
+
+/* ######################## Circle Feature Section ########################## */
+.circle-features {
+    padding-bottom: 60px;
+    background-color: #fff; /* White background */
+}
+
+.circle-grid {
+    display: flex;
+    justify-content: center; 
+    gap: 80px; 
+    flex-wrap: wrap;
+}
+
+.circle-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+}
+
+.circle-img-box {
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%;
+    padding: 3px;
+    border: 3px solid #1F4037; 
+    overflow: hidden; 
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.circle-img-box:hover {
+    transform: scale(1.05); 
+}
+
+.circle-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+.circle-item p {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: #1F4037; 
+    line-height: 1.5;
+    font-weight: 500;
+}
+/* ######################## Footer Section ########################## */
+
+.site-footer {
+    background-color: var(--accent-color); 
+    color: #fff;
+    padding-top: 80px;
+    padding-bottom: 30px;
+    font-family: var(--font-body);
+}
+.site-footer-container{
+    padding: 0 4rem;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-brand {
+    flex: 1; /* Takes up 1.5x space compared to other columns */
+    padding-right: 30px;
+}
+
+.footer-logo img {
+    height: 80px; 
+    margin-bottom: 25px;
+    filter: brightness(0) invert(1); /* Turns a black logo into white automatically */
+}
+.footer-brand p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #E0E0E0; /* Slightly off-white for readability */
+}
+
+.footer-links {
+    flex: 1;
+}
+.footer-link-container{
+    box-sizing: initial;
+    display: flex;
+    flex: 1.2;
+    justify-content: center;
+    gap: 10px;
+}
+.footer-links h4 {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #E0E0E0;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: var(--gold-color); 
+}
+
+.copyright-bar {
+    background-color: #2A5C50;
+    text-align: center;
+    padding: 7px 0;
+    border-radius: 8px;
+}
+
+.copyright-bar p {
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+}
+
+.social-proof {
+    display: none; /* Hidden on Desktop */
+}
+
+/* .social-gallery-placeholder {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        height: 120px;
+    }
+    .social-gallery-placeholder div {
+        background-color: #ccc;
+        width: 100%;
+        height: 100%;
+    } */

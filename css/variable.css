@@ -1,0 +1,16 @@
+:root {
+  --primary-color: #FDFBF7; /* Cream background */
+  --accent-color: #1A3D32;  /* Deep Green text/bg */
+  --gold-color: #D4AF37;    /* Gold for prices/stars */
+  --text-dark: #333333;/* Typography */
+  --light-pink :rgb(253, 234, 205) ;
+  --dark-pink :rgba(253, 234, 205, 0.92) ;
+  --font-heading: 'Playfair Display', serif;
+  --heading-size:3rem;
+  --font-body: 'Poppins', sans-serif;
+  --container-width: 1200px;   /* Spacing */
+  --header-height: 80px;
+
+  --small-size-padding:10px 1.5rem;
+  --small-heading-size: 2rem;
+}

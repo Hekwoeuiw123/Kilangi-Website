@@ -1,0 +1,498 @@
+/* ######################## Responsive Buttons ########################## */
+@media screen and (max-width: 1100px) {
+
+    .btn-primary,
+    .btn-dark {
+        padding: 12px 28px;
+        font-size: 0.95rem;
+    }
+}
+
+@media screen and (max-width: 900px) {
+
+    .btn-primary,
+    .btn-dark {
+        padding: 10px 24px;
+        font-size: 0.9rem;
+    }
+
+    .btn-sec {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .btn-primary i,
+    .btn-dark i {
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .btn-primary,
+    .btn-dark {
+        padding: 12px 20px;
+        font-size: 0.95rem;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .btn-primary,
+    .btn-dark {
+        padding: 10px 18px;
+        font-size: 0.85rem;
+    }
+}
+
+
+/* ######################## Top-Bar ########################## */
+@media screen and (max-width: 768px) {
+    .top-bar {
+        letter-spacing: 0.2px;
+        padding: 8px 1rem;
+        font-size: 0.7rem
+    }
+}
+
+/* ######################## Nav-Bar ########################## */
+
+@media screen and (max-width: 768px) {
+    .nav-container {
+        padding: var(--small-size-padding);
+    }
+
+    .nav-upper {
+        display: flex;
+        flex-wrap: wrap;
+        /* Allows items to wrap to next line */
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .logo {
+        order: 1;
+        flex: 1;
+        /* Takes up available space to center itself */
+        text-align: center;
+        margin-right: -40px;
+        /* Offset the icons on the right to perfectly center logo */
+    }
+
+    .logo img {
+        height: 40px;
+        margin: 0 auto;
+    }
+
+    .nav-icons {
+        order: 2;
+        gap: 15px;
+        /* Tighter gap for mobile */
+        font-size: 1.2rem;
+        padding-right: 0;
+    }
+
+    .nav-icons i:last-child {
+        display: none;
+    }
+
+    .search {
+        order: 3;
+        width: 100%;
+        margin-top: 5px;
+        padding-left: 0;
+        /* Remove desktop padding */
+    }
+
+    .search input {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+    }
+
+    .mobile-nav-pills {
+        display: flex;
+    }
+
+    .nav-lower {
+        display: none;
+    }
+}
+
+
+/* ######################## Hero Section ########################## */
+
+@media screen and (max-width: 768px) {
+
+    .hero-right {
+        display: none;
+    }
+
+    .hero-left {
+        flex: none;
+        width: 100%;
+        height: 100%;
+        position: relative;
+    }
+
+    .hero-bg {
+        background-position: center center;
+        /* Ensure the fabric/model is centered */
+    }
+
+    .hero-content-overlay {
+        position: absolute;
+        bottom: 2rem;
+        left: 1.5rem;
+        right: 1.5rem;
+        padding: 0;
+        background-color: transparent;
+        text-align: left;
+    }
+
+    .hero-content-overlay h1 {
+        font-size: var(--small-heading-size);
+        line-height: 1.2;
+        margin-bottom: 1rem;
+    }
+
+    .hero-content-overlay p {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.5;
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 950px) {
+    .hero-content-overlay {
+        position: absolute;
+        bottom: 2rem;
+        left: 1.5rem;
+        right: 1.5rem;
+        padding: 0;
+        background-color: transparent;
+        text-align: left;
+    }
+}
+
+/* ######################## Feat Section ########################## */
+
+@media screen and (max-width: 768px) {
+    #feats {
+        padding: 1.5rem;
+    }
+
+    #feats ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+        font-size: 1rem;
+    }
+}
+
+/* ######################## Bestseller Section ########################## */
+
+@media (max-width: 950px) {
+    .section-header h2 {
+        font-size: 2.5rem;
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .bestseller-container {
+        padding: var(--small-size-padding);
+        padding-bottom: 2rem;
+    }
+
+    .section-header h2 {
+        font-size: var(--small-heading-size);
+        text-align: left;
+    }
+
+    .filter-tabs {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 10px;
+        padding-bottom: 10px;
+        margin-right: -1.5rem;
+        /* Extend scroll area to edge */
+        padding-right: 1.5rem;
+        /* Add padding back */
+    }
+
+    .filter-tabs button {
+        flex-shrink: 0;
+        /* Prevent buttons from squishing */
+        padding: 8px 24px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .product-img {
+        height: 300px;
+        width: 300px;
+        gap: 15px;
+        padding-bottom: 20px;
+        margin-right: -1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .product-img img {
+        height: 100%;
+        width: 100%;
+    }
+
+    .product-info h3 {
+        font-size: 0.95rem;
+        margin-bottom: 5px;
+    }
+
+    .price-box {
+        font-size: 1rem;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .product-grid {
+        display: flex;
+        gap: 20px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 20px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    /* Hide Scrollbar for Chrome, Safari and Opera */
+    .product-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .product-item {
+        min-width: 280px;
+        scroll-snap-align: start;
+    }
+
+    .reviews-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 20px;
+        padding-bottom: 20px;
+        scrollbar-width: none;
+        /* Hide scrollbar Firefox */
+    }
+
+    .review-card {
+        min-width: 280px;
+        scroll-snap-align: start;
+    }
+}
+
+/* ######################## RecentlyView Section  ########################## */
+@media (max-width: 950px) {
+    .recently-viewed .product-img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1.2 / 1;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .recently-viewed {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .recent-container {
+        padding: 0 1.5rem;
+    }
+
+    .recently-viewed h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .recent-grid {
+        display: flex;
+        grid-template-columns: none;
+        overflow-x: auto;
+        gap: 15px;
+        scroll-snap-type: x mandatory;
+        margin-right: -1.5rem;
+        padding-right: 1.5rem;
+        padding-bottom: 10px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .recent-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .recent-grid .product-item {
+        min-width: 75vw;
+        scroll-snap-align: center;
+    }
+
+    .recently-viewed .product-img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1.1 / 1;
+        margin-bottom: 10px;
+    }
+}
+
+/* ######################## Gift Section  ########################## */
+@media (max-width: 950px) {
+    .gift-container {
+        padding: 4rem 1.5rem;
+    }
+
+   .gift-layout {
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .gift-container {
+        padding: 3rem 0 3rem 1.5rem; 
+    }
+
+    .section-header {
+        margin-bottom: 25px;
+        padding-right: 1.5rem;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+        text-align: left; 
+        line-height: 1.2;
+    }
+
+    .gift-left {
+        display: none;
+    }
+
+    .gift-layout {
+        display: block;
+    }
+
+    .gift-right {
+        display: flex;
+        overflow-x: auto;
+        gap: 15px;
+        scroll-snap-type: x mandatory;
+        padding-right: 1.5rem; /* Space at end of scroll */
+        padding-bottom: 20px; /* Space for scrollbar */
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .gift-right::-webkit-scrollbar {
+        display: none;
+    }
+    .gift-item {
+        gap: 15px;
+    }
+
+    .gift-item img {
+        width: 300px;
+        height: 300px;
+        border-radius: 2px;
+    }
+
+    .btn-sec {
+        font-size: 14px;
+        padding: 12px 0;
+    }
+}
+
+/* ######################## Promo Section  ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
+
+/* ######################## Collection Section  ########################## */
+@media (max-width: 950px) {
+    .collection-container {
+        padding-top: 4rem;
+        padding-bottom: 2rem;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .collection-img img {
+        width: 300px;
+        height: 300px;
+        object-fit: none;
+    }
+
+    .collection-item a {
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .collection-container {
+        padding: var(--small-size-padding);
+        padding-top: 2rem;
+        padding-bottom: 2rem
+    }
+
+
+    .collection-img img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: none;
+        display: block;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .collection-item {
+        margin-bottom: 10px;
+    }
+
+    .collection-item a {
+        font-size: 1rem;
+        text-underline-offset: 3px;
+    }
+}
+
+/* ######################## Occasion Section ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
+
+/* ######################## Ethos Section ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
+
+/* ######################## Lab-Grown Section ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
+
+/* ######################## Testimonials Section ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
+
+/* ######################## Footer Section ########################## */
+@media (max-width: 950px) {}
+
+@media screen and (max-width: 768px) {}
