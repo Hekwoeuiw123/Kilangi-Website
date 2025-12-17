@@ -634,17 +634,179 @@
     }
 }
 
-/* ######################## Lab-Grown Section ########################## */
-@media (max-width: 950px) {}
+@media (max-width: 950px) {
+    .lab-container {
+        padding: 0 2rem;
+        gap: 30px;
+    }
+    
+    .features-grid {
+        gap: 20px;
+    }
+    .feature-box img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+    }
 
-@media screen and (max-width: 768px) {}
+}
+
+@media screen and (max-width: 768px) {
+    .lab-grown {
+        margin-top: 50px;
+        padding-top: 40px;
+        padding-bottom: 0;
+    }
+
+    .lab-container {
+        flex-direction: column-reverse;
+        padding: 0 1.5rem;
+        gap: 40px;
+    }
+
+    .lab-right {
+        width: 100%;
+        flex: none;
+    }
+
+    .lab-right h2 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .lab-right p {
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 10px;
+        justify-items: center;
+    }
+
+    .feature-box {
+        width: 100%;
+    }
+
+    .feature-box img {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 10px;
+    }
+
+    .feature-box span {
+        font-size: 12px;
+        max-width: 100px;
+    }
+
+    .lab-left {
+        width: 100%;
+        flex: none;
+        display: flex;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .lab-left img {
+        width: 120%;
+        max-width: none;
+        height: auto;
+        margin-bottom: -10px;
+        transform: translateY(10px);
+    }
+}
 
 /* ######################## Testimonials Section ########################## */
 @media (max-width: 950px) {}
 
 @media screen and (max-width: 768px) {}
 
-/* ######################## Footer Section ########################## */
-@media (max-width: 950px) {}
+/* ######################## Footer Section Responsive ########################## */
 
-@media screen and (max-width: 768px) {}
+@media (max-width: 950px) {
+    .site-footer {
+        padding-top: 50px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        padding-right: 0;
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .site-footer {
+        padding-top: 40px;
+        padding-bottom: 20px;
+    }
+
+    .site-footer-container {
+        padding: 0 1.5rem;
+    }
+
+    .footer-top {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 20px;
+    }
+
+    .footer-brand {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .footer-logo img {
+        height: 60px;
+        margin-bottom: 20px;
+    }
+
+    .footer-brand p {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+        color: #dcdcdc;
+    }
+
+    .footer-link-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        gap: 30px 15px;
+        justify-content: start;
+    }
+
+    .footer-links {
+        text-align: left;
+    }
+
+    .footer-links h4 {
+        font-size: 1rem;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .footer-links ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-links ul li a {
+        font-size: 13px;
+        color: #cfcfcf;
+    }
+
+    .copyright-bar {
+        margin-top: 10px;
+        padding: 10px;
+        font-size: 12px;
+    }
+}
