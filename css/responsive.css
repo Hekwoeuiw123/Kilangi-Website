@@ -567,9 +567,72 @@
 }
 
 /* ######################## Ethos Section ########################## */
-@media (max-width: 950px) {}
+@media (max-width: 950px) {
+    .ethos-container {
+        padding: 0 2rem;
+        gap: 30px;
+    }
+    
+    .ethos-left img {
+        height: 450px; /* Slightly smaller for tablets */
+    }
+}
 
-@media screen and (max-width: 768px) {}
+@media screen and (max-width: 768px) {
+    .ethos {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .ethos-container {
+        flex-direction: column; /* Stack image on top of text */
+        padding: 0 1.5rem;
+        gap: 25px;
+    }
+
+  
+    .ethos-left {
+        width: 100%;
+    }
+
+    .ethos-left img {
+        width: 100%;
+        height: auto; 
+        max-height: 400px; 
+        object-fit: cover;
+        border-radius: 2px;
+    }
+
+  
+    .ethos-right {
+        width: 100%;
+        padding-right: 0;
+        text-align: left; 
+    }
+
+    .ethos-right h5 {
+        font-size: 0.8rem;
+        margin-bottom: 10px;
+        color: #555;
+    }
+
+    .ethos-right h2 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .ethos-right p {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+        max-width: 100%;
+    }
+
+    .ethos-right .btn-dark {
+        padding: 12px 30px;
+        width: auto; 
+    }
+}
 
 /* ######################## Lab-Grown Section ########################## */
 @media (max-width: 950px) {}
